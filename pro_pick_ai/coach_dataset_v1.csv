@@ -1,0 +1,501 @@
+player_id,player_name,match_date,venue,fantasy_points,weather_condition
+3,MT Player 3,2025-05-02,Arun Jaitley Stadium,73,clear
+13,CK Player 1,2025-04-30,Arun Jaitley Stadium,67,overcast
+23,BR Player 5,2025-05-04,Eden Gardens,71,overcast
+14,CK Player 2,2025-04-08,Wankhede Stadium,46,overcast
+23,BR Player 5,2025-05-13,Wankhede Stadium,80,overcast
+22,BR Player 4,2025-06-27,M. A. Chidambaram Stadium,22,clear
+5,MT Player 5,2025-06-09,Arun Jaitley Stadium,28,overcast
+24,BR Player 6,2025-04-28,Arun Jaitley Stadium,41,overcast
+6,MT Player 6,2025-04-18,Wankhede Stadium,35,clear
+10,DS Player 4,2025-06-04,Arun Jaitley Stadium,41,overcast
+16,CK Player 4,2025-05-26,M. A. Chidambaram Stadium,42,overcast
+19,BR Player 1,2025-07-10,Eden Gardens,68,overcast
+24,BR Player 6,2025-07-10,M. A. Chidambaram Stadium,0,clear
+7,DS Player 1,2025-05-10,Wankhede Stadium,44,clear
+7,DS Player 1,2025-06-25,Wankhede Stadium,45,rain-interrupted
+4,MT Player 4,2025-04-14,Arun Jaitley Stadium,30,clear
+20,BR Player 2,2025-06-25,Eden Gardens,44,overcast
+20,BR Player 2,2025-06-11,Arun Jaitley Stadium,51,rain-interrupted
+15,CK Player 3,2025-07-07,M. A. Chidambaram Stadium,68,rain-interrupted
+8,DS Player 2,2025-05-14,M. A. Chidambaram Stadium,38,rain-interrupted
+22,BR Player 4,2025-04-30,Eden Gardens,72,clear
+8,DS Player 2,2025-04-24,Arun Jaitley Stadium,69,rain-interrupted
+11,DS Player 5,2025-05-24,Eden Gardens,75,clear
+1,MT Player 1,2025-06-24,Arun Jaitley Stadium,45,clear
+3,MT Player 3,2025-06-29,Wankhede Stadium,48,overcast
+5,MT Player 5,2025-07-07,M. A. Chidambaram Stadium,79,overcast
+10,DS Player 4,2025-05-15,Arun Jaitley Stadium,23,overcast
+16,CK Player 4,2025-05-28,Wankhede Stadium,32,overcast
+20,BR Player 2,2025-06-13,Wankhede Stadium,61,clear
+13,CK Player 1,2025-05-01,Wankhede Stadium,45,overcast
+24,BR Player 6,2025-06-06,Arun Jaitley Stadium,41,clear
+11,DS Player 5,2025-04-13,Wankhede Stadium,57,clear
+2,MT Player 2,2025-06-26,M. A. Chidambaram Stadium,67,clear
+23,BR Player 5,2025-04-26,M. A. Chidambaram Stadium,68,clear
+12,DS Player 6,2025-05-16,M. A. Chidambaram Stadium,47,rain-interrupted
+11,DS Player 5,2025-04-13,M. A. Chidambaram Stadium,81,rain-interrupted
+19,BR Player 1,2025-05-27,Arun Jaitley Stadium,9,clear
+13,CK Player 1,2025-04-20,Wankhede Stadium,37,overcast
+23,BR Player 5,2025-07-05,Arun Jaitley Stadium,75,clear
+12,DS Player 6,2025-06-27,Wankhede Stadium,52,clear
+13,CK Player 1,2025-05-16,Eden Gardens,52,clear
+16,CK Player 4,2025-05-22,Eden Gardens,39,clear
+2,MT Player 2,2025-04-23,Wankhede Stadium,63,overcast
+21,BR Player 3,2025-04-17,Arun Jaitley Stadium,50,rain-interrupted
+3,MT Player 3,2025-06-23,Wankhede Stadium,65,clear
+4,MT Player 4,2025-05-21,Wankhede Stadium,83,overcast
+17,CK Player 5,2025-06-11,Arun Jaitley Stadium,66,rain-interrupted
+21,BR Player 3,2025-05-11,Wankhede Stadium,81,rain-interrupted
+11,DS Player 5,2025-05-19,Arun Jaitley Stadium,59,rain-interrupted
+10,DS Player 4,2025-04-15,Wankhede Stadium,42,rain-interrupted
+23,BR Player 5,2025-06-27,Eden Gardens,41,clear
+8,DS Player 2,2025-04-13,Arun Jaitley Stadium,24,rain-interrupted
+16,CK Player 4,2025-04-30,M. A. Chidambaram Stadium,54,clear
+12,DS Player 6,2025-05-05,Eden Gardens,41,rain-interrupted
+4,MT Player 4,2025-05-22,M. A. Chidambaram Stadium,50,rain-interrupted
+21,BR Player 3,2025-05-26,Eden Gardens,48,clear
+20,BR Player 2,2025-04-08,M. A. Chidambaram Stadium,21,clear
+2,MT Player 2,2025-05-23,Eden Gardens,46,rain-interrupted
+4,MT Player 4,2025-06-23,M. A. Chidambaram Stadium,39,rain-interrupted
+24,BR Player 6,2025-05-25,Wankhede Stadium,57,rain-interrupted
+5,MT Player 5,2025-05-15,M. A. Chidambaram Stadium,51,clear
+17,CK Player 5,2025-07-04,Arun Jaitley Stadium,47,overcast
+23,BR Player 5,2025-04-30,Eden Gardens,47,overcast
+11,DS Player 5,2025-04-12,Arun Jaitley Stadium,70,clear
+24,BR Player 6,2025-04-29,M. A. Chidambaram Stadium,48,overcast
+21,BR Player 3,2025-06-03,M. A. Chidambaram Stadium,49,clear
+3,MT Player 3,2025-06-23,M. A. Chidambaram Stadium,76,clear
+21,BR Player 3,2025-05-14,Eden Gardens,95,clear
+16,CK Player 4,2025-06-16,Wankhede Stadium,49,clear
+20,BR Player 2,2025-05-03,Eden Gardens,35,overcast
+14,CK Player 2,2025-06-15,M. A. Chidambaram Stadium,61,clear
+12,DS Player 6,2025-06-29,M. A. Chidambaram Stadium,16,clear
+5,MT Player 5,2025-06-03,Arun Jaitley Stadium,59,clear
+21,BR Player 3,2025-04-06,M. A. Chidambaram Stadium,79,rain-interrupted
+18,CK Player 6,2025-04-04,Wankhede Stadium,32,overcast
+3,MT Player 3,2025-05-16,M. A. Chidambaram Stadium,69,rain-interrupted
+19,BR Player 1,2025-05-16,Wankhede Stadium,48,overcast
+21,BR Player 3,2025-05-19,Arun Jaitley Stadium,72,clear
+15,CK Player 3,2025-06-09,M. A. Chidambaram Stadium,67,clear
+6,MT Player 6,2025-04-07,Wankhede Stadium,54,overcast
+13,CK Player 1,2025-04-19,Arun Jaitley Stadium,57,rain-interrupted
+22,BR Player 4,2025-04-18,Wankhede Stadium,60,overcast
+8,DS Player 2,2025-05-06,Arun Jaitley Stadium,24,clear
+5,MT Player 5,2025-04-18,Arun Jaitley Stadium,73,overcast
+10,DS Player 4,2025-07-07,Wankhede Stadium,36,rain-interrupted
+13,CK Player 1,2025-05-26,Arun Jaitley Stadium,66,overcast
+16,CK Player 4,2025-04-19,Eden Gardens,39,clear
+14,CK Player 2,2025-04-22,Eden Gardens,46,overcast
+22,BR Player 4,2025-05-01,Arun Jaitley Stadium,51,overcast
+10,DS Player 4,2025-06-09,Arun Jaitley Stadium,69,rain-interrupted
+5,MT Player 5,2025-05-31,Wankhede Stadium,47,clear
+10,DS Player 4,2025-05-29,Eden Gardens,40,overcast
+24,BR Player 6,2025-06-20,M. A. Chidambaram Stadium,89,rain-interrupted
+23,BR Player 5,2025-05-03,Wankhede Stadium,68,overcast
+16,CK Player 4,2025-05-05,M. A. Chidambaram Stadium,76,overcast
+18,CK Player 6,2025-06-10,M. A. Chidambaram Stadium,42,clear
+2,MT Player 2,2025-05-21,Wankhede Stadium,47,clear
+10,DS Player 4,2025-05-04,M. A. Chidambaram Stadium,41,rain-interrupted
+12,DS Player 6,2025-06-19,Wankhede Stadium,58,clear
+22,BR Player 4,2025-06-02,Wankhede Stadium,45,clear
+23,BR Player 5,2025-04-06,M. A. Chidambaram Stadium,64,overcast
+2,MT Player 2,2025-06-05,M. A. Chidambaram Stadium,60,rain-interrupted
+9,DS Player 3,2025-05-05,Eden Gardens,73,clear
+2,MT Player 2,2025-07-05,Wankhede Stadium,59,rain-interrupted
+7,DS Player 1,2025-04-01,Wankhede Stadium,40,clear
+1,MT Player 1,2025-04-27,Wankhede Stadium,57,overcast
+13,CK Player 1,2025-04-07,M. A. Chidambaram Stadium,47,rain-interrupted
+9,DS Player 3,2025-05-02,Wankhede Stadium,37,rain-interrupted
+24,BR Player 6,2025-06-21,Wankhede Stadium,34,clear
+6,MT Player 6,2025-06-04,Arun Jaitley Stadium,34,overcast
+13,CK Player 1,2025-05-02,Wankhede Stadium,30,overcast
+23,BR Player 5,2025-05-19,M. A. Chidambaram Stadium,63,rain-interrupted
+5,MT Player 5,2025-04-29,Wankhede Stadium,45,rain-interrupted
+11,DS Player 5,2025-06-21,M. A. Chidambaram Stadium,70,rain-interrupted
+19,BR Player 1,2025-06-28,Arun Jaitley Stadium,71,overcast
+19,BR Player 1,2025-05-07,Wankhede Stadium,55,clear
+4,MT Player 4,2025-06-24,Wankhede Stadium,80,clear
+17,CK Player 5,2025-05-07,Arun Jaitley Stadium,58,overcast
+9,DS Player 3,2025-04-24,Wankhede Stadium,54,overcast
+1,MT Player 1,2025-05-21,M. A. Chidambaram Stadium,36,rain-interrupted
+12,DS Player 6,2025-06-03,Arun Jaitley Stadium,41,rain-interrupted
+2,MT Player 2,2025-06-15,Wankhede Stadium,39,overcast
+5,MT Player 5,2025-05-09,M. A. Chidambaram Stadium,59,clear
+16,CK Player 4,2025-04-24,Eden Gardens,55,overcast
+24,BR Player 6,2025-06-30,Arun Jaitley Stadium,58,rain-interrupted
+6,MT Player 6,2025-06-12,Arun Jaitley Stadium,20,clear
+14,CK Player 2,2025-07-01,Arun Jaitley Stadium,33,rain-interrupted
+8,DS Player 2,2025-04-24,M. A. Chidambaram Stadium,19,clear
+23,BR Player 5,2025-06-29,Eden Gardens,71,rain-interrupted
+12,DS Player 6,2025-06-02,Arun Jaitley Stadium,1,clear
+4,MT Player 4,2025-04-04,Arun Jaitley Stadium,43,rain-interrupted
+21,BR Player 3,2025-04-13,Wankhede Stadium,69,rain-interrupted
+20,BR Player 2,2025-06-25,Wankhede Stadium,59,clear
+18,CK Player 6,2025-06-08,Arun Jaitley Stadium,38,rain-interrupted
+12,DS Player 6,2025-06-01,M. A. Chidambaram Stadium,56,clear
+11,DS Player 5,2025-06-29,Wankhede Stadium,62,overcast
+1,MT Player 1,2025-05-26,Eden Gardens,29,clear
+22,BR Player 4,2025-06-21,Wankhede Stadium,46,rain-interrupted
+19,BR Player 1,2025-06-17,Wankhede Stadium,91,rain-interrupted
+4,MT Player 4,2025-05-18,Eden Gardens,71,rain-interrupted
+16,CK Player 4,2025-05-17,Arun Jaitley Stadium,92,clear
+14,CK Player 2,2025-06-19,M. A. Chidambaram Stadium,19,rain-interrupted
+2,MT Player 2,2025-06-21,Arun Jaitley Stadium,54,rain-interrupted
+16,CK Player 4,2025-05-13,M. A. Chidambaram Stadium,52,clear
+4,MT Player 4,2025-05-12,Arun Jaitley Stadium,9,rain-interrupted
+9,DS Player 3,2025-06-26,M. A. Chidambaram Stadium,87,overcast
+1,MT Player 1,2025-05-08,M. A. Chidambaram Stadium,29,rain-interrupted
+7,DS Player 1,2025-05-19,Wankhede Stadium,66,rain-interrupted
+21,BR Player 3,2025-04-10,Wankhede Stadium,47,overcast
+23,BR Player 5,2025-06-11,Arun Jaitley Stadium,91,rain-interrupted
+5,MT Player 5,2025-06-11,M. A. Chidambaram Stadium,75,rain-interrupted
+10,DS Player 4,2025-06-13,Arun Jaitley Stadium,24,overcast
+7,DS Player 1,2025-04-26,Wankhede Stadium,29,clear
+21,BR Player 3,2025-04-02,M. A. Chidambaram Stadium,44,clear
+9,DS Player 3,2025-04-08,Wankhede Stadium,40,clear
+18,CK Player 6,2025-05-29,Arun Jaitley Stadium,63,clear
+23,BR Player 5,2025-06-04,Wankhede Stadium,56,clear
+8,DS Player 2,2025-04-16,Arun Jaitley Stadium,68,clear
+1,MT Player 1,2025-06-10,Eden Gardens,62,clear
+20,BR Player 2,2025-06-13,Eden Gardens,52,overcast
+18,CK Player 6,2025-06-26,Wankhede Stadium,48,overcast
+15,CK Player 3,2025-06-12,Wankhede Stadium,38,overcast
+24,BR Player 6,2025-04-05,M. A. Chidambaram Stadium,89,clear
+22,BR Player 4,2025-05-31,Eden Gardens,53,overcast
+7,DS Player 1,2025-04-30,M. A. Chidambaram Stadium,82,clear
+9,DS Player 3,2025-06-02,Eden Gardens,91,overcast
+13,CK Player 1,2025-06-21,Eden Gardens,64,clear
+6,MT Player 6,2025-05-22,M. A. Chidambaram Stadium,35,overcast
+19,BR Player 1,2025-05-08,Wankhede Stadium,33,rain-interrupted
+2,MT Player 2,2025-05-22,Wankhede Stadium,21,rain-interrupted
+1,MT Player 1,2025-06-27,Arun Jaitley Stadium,42,rain-interrupted
+21,BR Player 3,2025-06-30,M. A. Chidambaram Stadium,37,rain-interrupted
+7,DS Player 1,2025-04-20,Eden Gardens,34,overcast
+2,MT Player 2,2025-05-30,Arun Jaitley Stadium,38,clear
+6,MT Player 6,2025-06-08,Wankhede Stadium,49,rain-interrupted
+3,MT Player 3,2025-06-25,Arun Jaitley Stadium,45,clear
+16,CK Player 4,2025-05-26,Arun Jaitley Stadium,9,rain-interrupted
+9,DS Player 3,2025-05-23,Arun Jaitley Stadium,84,clear
+1,MT Player 1,2025-06-01,Wankhede Stadium,56,overcast
+24,BR Player 6,2025-06-06,Arun Jaitley Stadium,49,clear
+16,CK Player 4,2025-06-01,Arun Jaitley Stadium,69,clear
+12,DS Player 6,2025-05-12,M. A. Chidambaram Stadium,47,overcast
+18,CK Player 6,2025-04-22,Arun Jaitley Stadium,55,overcast
+17,CK Player 5,2025-07-06,Eden Gardens,63,overcast
+13,CK Player 1,2025-05-16,M. A. Chidambaram Stadium,50,rain-interrupted
+6,MT Player 6,2025-06-27,M. A. Chidambaram Stadium,28,clear
+21,BR Player 3,2025-04-12,Wankhede Stadium,52,overcast
+17,CK Player 5,2025-04-04,Arun Jaitley Stadium,23,clear
+18,CK Player 6,2025-07-07,Arun Jaitley Stadium,53,rain-interrupted
+6,MT Player 6,2025-06-30,Arun Jaitley Stadium,19,rain-interrupted
+11,DS Player 5,2025-04-03,Arun Jaitley Stadium,60,clear
+7,DS Player 1,2025-06-26,Eden Gardens,67,overcast
+3,MT Player 3,2025-06-14,Wankhede Stadium,82,overcast
+18,CK Player 6,2025-05-08,Arun Jaitley Stadium,73,overcast
+16,CK Player 4,2025-04-22,Eden Gardens,37,clear
+7,DS Player 1,2025-06-07,M. A. Chidambaram Stadium,91,overcast
+1,MT Player 1,2025-06-19,Wankhede Stadium,46,clear
+8,DS Player 2,2025-06-12,Wankhede Stadium,30,clear
+2,MT Player 2,2025-06-09,M. A. Chidambaram Stadium,58,clear
+10,DS Player 4,2025-04-06,Arun Jaitley Stadium,52,rain-interrupted
+17,CK Player 5,2025-06-15,Arun Jaitley Stadium,25,clear
+3,MT Player 3,2025-06-10,M. A. Chidambaram Stadium,80,clear
+22,BR Player 4,2025-05-25,Arun Jaitley Stadium,46,rain-interrupted
+2,MT Player 2,2025-04-02,Wankhede Stadium,40,overcast
+1,MT Player 1,2025-07-10,Eden Gardens,70,clear
+18,CK Player 6,2025-07-08,Arun Jaitley Stadium,37,overcast
+11,DS Player 5,2025-06-08,Eden Gardens,67,overcast
+24,BR Player 6,2025-04-04,Eden Gardens,52,overcast
+13,CK Player 1,2025-04-15,Arun Jaitley Stadium,63,rain-interrupted
+22,BR Player 4,2025-06-06,Eden Gardens,57,clear
+1,MT Player 1,2025-06-04,Eden Gardens,38,overcast
+11,DS Player 5,2025-05-16,Arun Jaitley Stadium,32,overcast
+17,CK Player 5,2025-05-23,Eden Gardens,48,rain-interrupted
+17,CK Player 5,2025-06-14,Wankhede Stadium,56,clear
+3,MT Player 3,2025-04-06,Wankhede Stadium,54,rain-interrupted
+6,MT Player 6,2025-04-04,Arun Jaitley Stadium,56,overcast
+21,BR Player 3,2025-06-30,Arun Jaitley Stadium,47,overcast
+7,DS Player 1,2025-05-28,M. A. Chidambaram Stadium,80,clear
+24,BR Player 6,2025-04-17,Arun Jaitley Stadium,36,rain-interrupted
+12,DS Player 6,2025-05-16,Arun Jaitley Stadium,78,overcast
+6,MT Player 6,2025-07-09,Arun Jaitley Stadium,38,clear
+6,MT Player 6,2025-04-26,Eden Gardens,27,rain-interrupted
+3,MT Player 3,2025-04-11,Eden Gardens,73,rain-interrupted
+21,BR Player 3,2025-05-27,Arun Jaitley Stadium,93,clear
+10,DS Player 4,2025-06-15,Eden Gardens,30,clear
+6,MT Player 6,2025-04-12,Eden Gardens,31,overcast
+17,CK Player 5,2025-06-13,Arun Jaitley Stadium,56,rain-interrupted
+23,BR Player 5,2025-05-07,Eden Gardens,35,overcast
+24,BR Player 6,2025-06-13,Wankhede Stadium,37,rain-interrupted
+18,CK Player 6,2025-05-14,Eden Gardens,0,overcast
+5,MT Player 5,2025-05-19,Wankhede Stadium,61,overcast
+1,MT Player 1,2025-05-18,Wankhede Stadium,89,clear
+23,BR Player 5,2025-04-07,Eden Gardens,76,overcast
+14,CK Player 2,2025-06-17,Arun Jaitley Stadium,27,rain-interrupted
+19,BR Player 1,2025-05-22,M. A. Chidambaram Stadium,55,overcast
+22,BR Player 4,2025-04-18,Wankhede Stadium,22,overcast
+13,CK Player 1,2025-05-18,Arun Jaitley Stadium,53,overcast
+14,CK Player 2,2025-07-10,Eden Gardens,48,clear
+19,BR Player 1,2025-06-12,Eden Gardens,64,clear
+1,MT Player 1,2025-06-06,M. A. Chidambaram Stadium,43,rain-interrupted
+18,CK Player 6,2025-06-25,Wankhede Stadium,47,overcast
+24,BR Player 6,2025-07-10,M. A. Chidambaram Stadium,58,clear
+6,MT Player 6,2025-05-10,Arun Jaitley Stadium,49,overcast
+1,MT Player 1,2025-04-21,Wankhede Stadium,46,clear
+9,DS Player 3,2025-05-28,Eden Gardens,22,overcast
+20,BR Player 2,2025-07-05,M. A. Chidambaram Stadium,36,clear
+20,BR Player 2,2025-04-23,M. A. Chidambaram Stadium,32,rain-interrupted
+12,DS Player 6,2025-05-14,M. A. Chidambaram Stadium,40,clear
+1,MT Player 1,2025-05-21,Wankhede Stadium,72,rain-interrupted
+15,CK Player 3,2025-05-03,M. A. Chidambaram Stadium,64,clear
+22,BR Player 4,2025-04-26,Arun Jaitley Stadium,47,overcast
+13,CK Player 1,2025-05-31,Eden Gardens,92,rain-interrupted
+17,CK Player 5,2025-06-17,Arun Jaitley Stadium,87,clear
+23,BR Player 5,2025-06-04,M. A. Chidambaram Stadium,59,overcast
+4,MT Player 4,2025-04-05,Eden Gardens,30,overcast
+10,DS Player 4,2025-06-01,Arun Jaitley Stadium,27,overcast
+21,BR Player 3,2025-05-20,Eden Gardens,81,rain-interrupted
+3,MT Player 3,2025-04-29,Eden Gardens,71,clear
+11,DS Player 5,2025-05-06,M. A. Chidambaram Stadium,45,overcast
+10,DS Player 4,2025-05-14,M. A. Chidambaram Stadium,59,overcast
+10,DS Player 4,2025-06-22,Wankhede Stadium,12,overcast
+9,DS Player 3,2025-04-28,M. A. Chidambaram Stadium,63,clear
+5,MT Player 5,2025-06-29,Arun Jaitley Stadium,63,clear
+23,BR Player 5,2025-06-18,Eden Gardens,36,clear
+2,MT Player 2,2025-05-16,Arun Jaitley Stadium,39,overcast
+13,CK Player 1,2025-06-20,Wankhede Stadium,80,clear
+12,DS Player 6,2025-04-29,M. A. Chidambaram Stadium,39,overcast
+2,MT Player 2,2025-06-28,Arun Jaitley Stadium,45,clear
+14,CK Player 2,2025-06-20,M. A. Chidambaram Stadium,15,overcast
+24,BR Player 6,2025-06-08,Arun Jaitley Stadium,64,clear
+11,DS Player 5,2025-04-04,Wankhede Stadium,26,clear
+21,BR Player 3,2025-06-15,Arun Jaitley Stadium,36,overcast
+12,DS Player 6,2025-06-30,Wankhede Stadium,37,clear
+17,CK Player 5,2025-06-14,Wankhede Stadium,77,rain-interrupted
+24,BR Player 6,2025-06-15,Wankhede Stadium,57,clear
+1,MT Player 1,2025-07-03,Eden Gardens,76,overcast
+5,MT Player 5,2025-06-02,M. A. Chidambaram Stadium,75,clear
+23,BR Player 5,2025-04-24,Wankhede Stadium,72,overcast
+20,BR Player 2,2025-06-03,Eden Gardens,24,clear
+4,MT Player 4,2025-05-24,Wankhede Stadium,10,overcast
+21,BR Player 3,2025-05-20,Wankhede Stadium,74,rain-interrupted
+19,BR Player 1,2025-05-14,M. A. Chidambaram Stadium,85,clear
+22,BR Player 4,2025-04-27,M. A. Chidambaram Stadium,46,overcast
+20,BR Player 2,2025-07-03,Arun Jaitley Stadium,54,rain-interrupted
+11,DS Player 5,2025-06-20,M. A. Chidambaram Stadium,55,clear
+4,MT Player 4,2025-04-26,Arun Jaitley Stadium,32,rain-interrupted
+5,MT Player 5,2025-04-14,Arun Jaitley Stadium,77,rain-interrupted
+6,MT Player 6,2025-07-06,Wankhede Stadium,58,overcast
+7,DS Player 1,2025-05-31,Arun Jaitley Stadium,95,clear
+3,MT Player 3,2025-06-24,Arun Jaitley Stadium,48,clear
+20,BR Player 2,2025-05-18,Arun Jaitley Stadium,25,rain-interrupted
+4,MT Player 4,2025-05-31,Arun Jaitley Stadium,50,rain-interrupted
+1,MT Player 1,2025-06-15,Arun Jaitley Stadium,68,clear
+19,BR Player 1,2025-06-10,Eden Gardens,48,clear
+24,BR Player 6,2025-04-13,Arun Jaitley Stadium,36,rain-interrupted
+21,BR Player 3,2025-04-06,M. A. Chidambaram Stadium,31,clear
+10,DS Player 4,2025-05-10,Wankhede Stadium,33,overcast
+22,BR Player 4,2025-07-04,Wankhede Stadium,52,overcast
+15,CK Player 3,2025-05-29,Wankhede Stadium,53,rain-interrupted
+24,BR Player 6,2025-06-21,Arun Jaitley Stadium,59,rain-interrupted
+13,CK Player 1,2025-04-06,Arun Jaitley Stadium,67,overcast
+22,BR Player 4,2025-04-08,M. A. Chidambaram Stadium,1,clear
+17,CK Player 5,2025-05-02,Wankhede Stadium,32,clear
+22,BR Player 4,2025-04-01,Arun Jaitley Stadium,0,rain-interrupted
+22,BR Player 4,2025-05-21,Wankhede Stadium,36,clear
+18,CK Player 6,2025-06-11,M. A. Chidambaram Stadium,61,overcast
+9,DS Player 3,2025-04-19,Arun Jaitley Stadium,74,overcast
+4,MT Player 4,2025-06-24,Eden Gardens,79,rain-interrupted
+20,BR Player 2,2025-06-06,Eden Gardens,54,clear
+1,MT Player 1,2025-07-09,Wankhede Stadium,35,clear
+13,CK Player 1,2025-05-13,Eden Gardens,79,clear
+14,CK Player 2,2025-07-06,Wankhede Stadium,72,rain-interrupted
+11,DS Player 5,2025-05-28,M. A. Chidambaram Stadium,59,overcast
+16,CK Player 4,2025-06-24,Arun Jaitley Stadium,82,rain-interrupted
+14,CK Player 2,2025-06-29,Arun Jaitley Stadium,64,rain-interrupted
+20,BR Player 2,2025-04-22,M. A. Chidambaram Stadium,53,clear
+14,CK Player 2,2025-04-10,Wankhede Stadium,51,overcast
+21,BR Player 3,2025-05-05,Eden Gardens,93,rain-interrupted
+18,CK Player 6,2025-07-02,Arun Jaitley Stadium,44,clear
+24,BR Player 6,2025-04-04,M. A. Chidambaram Stadium,40,overcast
+9,DS Player 3,2025-05-15,Wankhede Stadium,63,clear
+20,BR Player 2,2025-06-18,Arun Jaitley Stadium,50,rain-interrupted
+10,DS Player 4,2025-04-27,M. A. Chidambaram Stadium,39,overcast
+1,MT Player 1,2025-07-01,Arun Jaitley Stadium,79,clear
+5,MT Player 5,2025-04-10,Eden Gardens,45,clear
+9,DS Player 3,2025-06-24,Wankhede Stadium,26,overcast
+17,CK Player 5,2025-05-15,Wankhede Stadium,74,overcast
+9,DS Player 3,2025-06-18,M. A. Chidambaram Stadium,27,rain-interrupted
+6,MT Player 6,2025-05-12,M. A. Chidambaram Stadium,59,clear
+16,CK Player 4,2025-07-09,M. A. Chidambaram Stadium,63,overcast
+18,CK Player 6,2025-04-21,Wankhede Stadium,40,rain-interrupted
+1,MT Player 1,2025-06-06,Arun Jaitley Stadium,49,clear
+6,MT Player 6,2025-06-11,Arun Jaitley Stadium,39,clear
+11,DS Player 5,2025-05-13,Eden Gardens,74,rain-interrupted
+2,MT Player 2,2025-04-09,Wankhede Stadium,45,overcast
+13,CK Player 1,2025-04-20,Arun Jaitley Stadium,32,overcast
+3,MT Player 3,2025-07-10,Arun Jaitley Stadium,64,overcast
+17,CK Player 5,2025-05-16,M. A. Chidambaram Stadium,39,rain-interrupted
+1,MT Player 1,2025-05-20,Arun Jaitley Stadium,81,rain-interrupted
+4,MT Player 4,2025-05-30,M. A. Chidambaram Stadium,85,clear
+16,CK Player 4,2025-04-10,Arun Jaitley Stadium,25,clear
+22,BR Player 4,2025-05-05,Arun Jaitley Stadium,21,clear
+16,CK Player 4,2025-05-26,Wankhede Stadium,60,rain-interrupted
+10,DS Player 4,2025-04-23,Arun Jaitley Stadium,41,clear
+17,CK Player 5,2025-04-08,Arun Jaitley Stadium,108,clear
+6,MT Player 6,2025-06-20,Eden Gardens,75,rain-interrupted
+16,CK Player 4,2025-04-13,Wankhede Stadium,34,clear
+23,BR Player 5,2025-06-06,Eden Gardens,47,clear
+17,CK Player 5,2025-06-04,Arun Jaitley Stadium,39,clear
+16,CK Player 4,2025-06-29,M. A. Chidambaram Stadium,76,rain-interrupted
+21,BR Player 3,2025-05-14,M. A. Chidambaram Stadium,39,overcast
+23,BR Player 5,2025-05-30,Arun Jaitley Stadium,70,overcast
+24,BR Player 6,2025-06-06,Arun Jaitley Stadium,57,overcast
+17,CK Player 5,2025-05-14,Arun Jaitley Stadium,55,rain-interrupted
+21,BR Player 3,2025-06-05,Wankhede Stadium,0,rain-interrupted
+10,DS Player 4,2025-06-12,M. A. Chidambaram Stadium,0,overcast
+15,CK Player 3,2025-04-03,M. A. Chidambaram Stadium,63,overcast
+21,BR Player 3,2025-05-14,Arun Jaitley Stadium,65,rain-interrupted
+5,MT Player 5,2025-05-17,Eden Gardens,59,rain-interrupted
+4,MT Player 4,2025-04-22,Eden Gardens,22,clear
+4,MT Player 4,2025-06-20,M. A. Chidambaram Stadium,34,rain-interrupted
+21,BR Player 3,2025-06-18,Eden Gardens,84,rain-interrupted
+3,MT Player 3,2025-06-05,Wankhede Stadium,72,clear
+17,CK Player 5,2025-05-18,Eden Gardens,55,overcast
+5,MT Player 5,2025-07-06,Arun Jaitley Stadium,74,rain-interrupted
+19,BR Player 1,2025-05-27,Arun Jaitley Stadium,81,rain-interrupted
+12,DS Player 6,2025-06-07,Wankhede Stadium,62,rain-interrupted
+19,BR Player 1,2025-04-10,Arun Jaitley Stadium,85,clear
+20,BR Player 2,2025-04-08,Wankhede Stadium,26,overcast
+16,CK Player 4,2025-05-30,Arun Jaitley Stadium,72,overcast
+3,MT Player 3,2025-05-01,M. A. Chidambaram Stadium,70,rain-interrupted
+22,BR Player 4,2025-06-13,M. A. Chidambaram Stadium,42,overcast
+15,CK Player 3,2025-05-01,Eden Gardens,69,overcast
+10,DS Player 4,2025-06-02,M. A. Chidambaram Stadium,23,rain-interrupted
+3,MT Player 3,2025-06-14,M. A. Chidambaram Stadium,52,clear
+5,MT Player 5,2025-07-01,M. A. Chidambaram Stadium,35,rain-interrupted
+15,CK Player 3,2025-06-03,Wankhede Stadium,40,clear
+3,MT Player 3,2025-05-20,M. A. Chidambaram Stadium,107,rain-interrupted
+18,CK Player 6,2025-04-04,Eden Gardens,43,rain-interrupted
+3,MT Player 3,2025-04-09,Arun Jaitley Stadium,46,clear
+12,DS Player 6,2025-05-22,Eden Gardens,35,rain-interrupted
+15,CK Player 3,2025-06-10,M. A. Chidambaram Stadium,63,clear
+6,MT Player 6,2025-04-16,Eden Gardens,55,overcast
+21,BR Player 3,2025-07-10,Wankhede Stadium,81,overcast
+24,BR Player 6,2025-04-21,M. A. Chidambaram Stadium,47,clear
+13,CK Player 1,2025-07-09,M. A. Chidambaram Stadium,72,clear
+15,CK Player 3,2025-04-02,Arun Jaitley Stadium,79,overcast
+5,MT Player 5,2025-04-26,M. A. Chidambaram Stadium,55,clear
+11,DS Player 5,2025-05-01,M. A. Chidambaram Stadium,25,overcast
+6,MT Player 6,2025-05-01,Eden Gardens,28,clear
+16,CK Player 4,2025-06-25,Wankhede Stadium,13,rain-interrupted
+13,CK Player 1,2025-06-01,Eden Gardens,100,overcast
+5,MT Player 5,2025-05-02,Wankhede Stadium,50,clear
+13,CK Player 1,2025-05-04,Arun Jaitley Stadium,88,overcast
+21,BR Player 3,2025-04-25,Eden Gardens,70,rain-interrupted
+2,MT Player 2,2025-04-18,Wankhede Stadium,55,clear
+11,DS Player 5,2025-05-12,Wankhede Stadium,73,overcast
+20,BR Player 2,2025-06-25,Wankhede Stadium,65,clear
+19,BR Player 1,2025-06-26,Arun Jaitley Stadium,50,rain-interrupted
+1,MT Player 1,2025-06-27,M. A. Chidambaram Stadium,53,overcast
+16,CK Player 4,2025-06-28,Arun Jaitley Stadium,47,overcast
+10,DS Player 4,2025-07-05,Wankhede Stadium,58,rain-interrupted
+22,BR Player 4,2025-07-10,M. A. Chidambaram Stadium,43,rain-interrupted
+11,DS Player 5,2025-04-11,Arun Jaitley Stadium,77,overcast
+17,CK Player 5,2025-04-15,Eden Gardens,34,rain-interrupted
+6,MT Player 6,2025-05-01,Arun Jaitley Stadium,44,rain-interrupted
+13,CK Player 1,2025-04-23,M. A. Chidambaram Stadium,43,rain-interrupted
+22,BR Player 4,2025-06-15,Eden Gardens,57,overcast
+22,BR Player 4,2025-06-10,Eden Gardens,16,overcast
+24,BR Player 6,2025-05-08,Arun Jaitley Stadium,54,rain-interrupted
+11,DS Player 5,2025-06-08,M. A. Chidambaram Stadium,79,rain-interrupted
+18,CK Player 6,2025-04-25,Eden Gardens,81,clear
+6,MT Player 6,2025-06-25,Arun Jaitley Stadium,50,overcast
+14,CK Player 2,2025-05-21,Wankhede Stadium,37,rain-interrupted
+11,DS Player 5,2025-06-22,Arun Jaitley Stadium,65,overcast
+14,CK Player 2,2025-06-23,M. A. Chidambaram Stadium,29,overcast
+16,CK Player 4,2025-05-25,Arun Jaitley Stadium,34,clear
+12,DS Player 6,2025-04-24,Arun Jaitley Stadium,79,overcast
+13,CK Player 1,2025-04-23,M. A. Chidambaram Stadium,55,overcast
+21,BR Player 3,2025-05-13,Eden Gardens,61,clear
+7,DS Player 1,2025-06-20,M. A. Chidambaram Stadium,41,clear
+22,BR Player 4,2025-06-05,Eden Gardens,92,rain-interrupted
+2,MT Player 2,2025-07-09,M. A. Chidambaram Stadium,85,rain-interrupted
+20,BR Player 2,2025-05-12,M. A. Chidambaram Stadium,39,overcast
+16,CK Player 4,2025-06-27,M. A. Chidambaram Stadium,44,overcast
+16,CK Player 4,2025-06-25,Arun Jaitley Stadium,36,overcast
+9,DS Player 3,2025-05-01,Eden Gardens,46,rain-interrupted
+6,MT Player 6,2025-05-08,Arun Jaitley Stadium,3,overcast
+17,CK Player 5,2025-05-01,Eden Gardens,34,overcast
+7,DS Player 1,2025-04-20,Arun Jaitley Stadium,33,clear
+3,MT Player 3,2025-06-06,Arun Jaitley Stadium,67,rain-interrupted
+6,MT Player 6,2025-04-09,M. A. Chidambaram Stadium,53,rain-interrupted
+4,MT Player 4,2025-07-08,Eden Gardens,56,clear
+22,BR Player 4,2025-07-01,Wankhede Stadium,63,clear
+17,CK Player 5,2025-04-18,Eden Gardens,40,rain-interrupted
+23,BR Player 5,2025-07-05,Eden Gardens,60,clear
+22,BR Player 4,2025-05-09,Wankhede Stadium,36,rain-interrupted
+17,CK Player 5,2025-04-08,Wankhede Stadium,71,overcast
+10,DS Player 4,2025-06-30,M. A. Chidambaram Stadium,35,overcast
+3,MT Player 3,2025-07-09,Arun Jaitley Stadium,80,clear
+8,DS Player 2,2025-06-07,M. A. Chidambaram Stadium,63,rain-interrupted
+24,BR Player 6,2025-05-11,Arun Jaitley Stadium,53,rain-interrupted
+2,MT Player 2,2025-05-19,M. A. Chidambaram Stadium,84,overcast
+13,CK Player 1,2025-06-08,Eden Gardens,67,clear
+2,MT Player 2,2025-04-11,M. A. Chidambaram Stadium,32,rain-interrupted
+17,CK Player 5,2025-04-07,Wankhede Stadium,97,rain-interrupted
+14,CK Player 2,2025-05-06,M. A. Chidambaram Stadium,43,overcast
+15,CK Player 3,2025-04-14,M. A. Chidambaram Stadium,53,rain-interrupted
+23,BR Player 5,2025-07-01,Wankhede Stadium,81,rain-interrupted
+20,BR Player 2,2025-04-29,Arun Jaitley Stadium,35,rain-interrupted
+13,CK Player 1,2025-04-26,M. A. Chidambaram Stadium,14,rain-interrupted
+5,MT Player 5,2025-04-14,M. A. Chidambaram Stadium,74,overcast
+20,BR Player 2,2025-04-28,M. A. Chidambaram Stadium,37,rain-interrupted
+2,MT Player 2,2025-06-13,Arun Jaitley Stadium,69,overcast
+6,MT Player 6,2025-04-28,Arun Jaitley Stadium,69,clear
+5,MT Player 5,2025-05-12,M. A. Chidambaram Stadium,69,overcast
+1,MT Player 1,2025-05-11,Wankhede Stadium,54,rain-interrupted
+19,BR Player 1,2025-07-05,M. A. Chidambaram Stadium,77,rain-interrupted
+24,BR Player 6,2025-04-20,Eden Gardens,39,overcast
+6,MT Player 6,2025-05-08,Wankhede Stadium,57,clear
+21,BR Player 3,2025-04-12,Eden Gardens,47,overcast
+16,CK Player 4,2025-04-02,Arun Jaitley Stadium,26,clear
+2,MT Player 2,2025-06-25,Wankhede Stadium,41,overcast
+2,MT Player 2,2025-05-04,M. A. Chidambaram Stadium,60,rain-interrupted
+4,MT Player 4,2025-06-20,Eden Gardens,53,overcast
+21,BR Player 3,2025-05-01,Wankhede Stadium,34,rain-interrupted
+2,MT Player 2,2025-06-27,Wankhede Stadium,61,clear
+12,DS Player 6,2025-05-30,Arun Jaitley Stadium,27,rain-interrupted
+12,DS Player 6,2025-07-09,Eden Gardens,19,clear
+17,CK Player 5,2025-05-08,Eden Gardens,42,rain-interrupted
+18,CK Player 6,2025-04-30,Wankhede Stadium,82,overcast
+13,CK Player 1,2025-05-02,Arun Jaitley Stadium,72,overcast
+11,DS Player 5,2025-05-16,Eden Gardens,72,overcast
+10,DS Player 4,2025-04-11,Eden Gardens,17,rain-interrupted
+11,DS Player 5,2025-06-17,Wankhede Stadium,50,overcast
+20,BR Player 2,2025-07-02,Wankhede Stadium,16,overcast
+9,DS Player 3,2025-06-05,M. A. Chidambaram Stadium,56,clear
+12,DS Player 6,2025-06-25,Eden Gardens,47,rain-interrupted
+9,DS Player 3,2025-05-12,Eden Gardens,88,overcast
+16,CK Player 4,2025-05-15,M. A. Chidambaram Stadium,68,clear
+9,DS Player 3,2025-04-28,M. A. Chidambaram Stadium,66,rain-interrupted
+14,CK Player 2,2025-05-15,Eden Gardens,71,rain-interrupted
+8,DS Player 2,2025-05-05,M. A. Chidambaram Stadium,67,overcast
+19,BR Player 1,2025-06-10,Wankhede Stadium,105,overcast
+2,MT Player 2,2025-05-11,Wankhede Stadium,59,overcast
+7,DS Player 1,2025-05-15,M. A. Chidambaram Stadium,75,rain-interrupted
+22,BR Player 4,2025-05-25,Arun Jaitley Stadium,27,clear
+7,DS Player 1,2025-06-15,M. A. Chidambaram Stadium,37,overcast
+6,MT Player 6,2025-05-03,M. A. Chidambaram Stadium,40,clear
+12,DS Player 6,2025-04-15,Wankhede Stadium,53,clear
+21,BR Player 3,2025-04-17,Wankhede Stadium,47,rain-interrupted
+2,MT Player 2,2025-07-06,Eden Gardens,48,clear
+10,DS Player 4,2025-04-29,Arun Jaitley Stadium,60,rain-interrupted
+24,BR Player 6,2025-04-25,Arun Jaitley Stadium,53,overcast
+3,MT Player 3,2025-05-28,Wankhede Stadium,30,rain-interrupted
+21,BR Player 3,2025-04-28,Wankhede Stadium,91,clear
+16,CK Player 4,2025-04-02,Eden Gardens,53,rain-interrupted
+16,CK Player 4,2025-06-26,Arun Jaitley Stadium,29,rain-interrupted
+17,CK Player 5,2025-06-16,Wankhede Stadium,66,overcast
+4,MT Player 4,2025-05-30,Arun Jaitley Stadium,34,overcast

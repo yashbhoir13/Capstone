@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "AI Sports Analytics",
+    "slug": "ai-sports-analytics",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0D1321"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}

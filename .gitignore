@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+**/node_modules/
+
+# build files
+build/
+dist/
+.expo/
+android/build/
+ios/build/
+
+# env
+.env
+
+# logs
+*.log
